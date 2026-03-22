@@ -1,0 +1,83 @@
+name: EastSub
+main: open.sub.main.Main
+version: 1.10
+api-version: 1.13
+softdepend: [CoreProtect]
+author: east_company
+
+commands:
+  dice:
+    description: dice
+    permission: dice.commands.dice
+    permission-message: "you don't have any permissions!"
+  takarakuji:
+    description: takarakuji
+    permission: takarakuji.commands.takarakuji
+    permission-message: "you don't have any permissions!"
+  transform:
+    description: transform
+    permission: transform.commands.transform
+    permission-message: "you don't have any permissions!"
+  ai:
+    description: プレイヤーがaiと会話する
+    permission: ai.commands.ai
+    usage: /<command> <メッセージ>
+  rajikon:
+    description: ゾンビの召喚と削除を行うコマンド
+    usage: /zombie <summon|remove>
+  buckshot:
+    description: Manage Buckshot team
+    usage: /buckshot
+  exportchat:
+    description: Export chat logs to a text file
+    usage: /<command> <user> <time>
+  aigolem:
+    description: AI村人を召喚する
+    usage: /<command>
+  senko:
+    description: 線香花火の記録を表示する
+    usage: /senko top または /senko history <player>
+  pachinko:
+    description: パチンコ台を設置する
+    usage: /<command>
+  soccerball:
+    description: サッカーボールを召喚します。
+    usage: /soccerball
+  banzaiitem:
+    description: Banzaiアイテム管理コマンド
+    usage: /banzaiitem items <id>
+
+permissions:
+  dice.*:
+    children:
+      dice.commands.dice: true
+    description: open permission description
+    default: true
+  takarakuji.*:
+    children:
+      takarakuji.commands.takarakuji: true
+    description: open permission description
+    default: true
+  transform.*:
+    children:
+      transform.commands.transform: true
+    description: open permission description
+    default: true
+  onjchat.*:
+    children:
+      onjchat.commands.onjchat: true
+    description: open permission description
+    default: true
+  specteam.*:
+    children:
+      specteam.commands.specteam: true
+    description: "Specteam permissions"
+    default: op
+  ai.*:
+    children:
+      ai.commands.ai: true
+    description: "ai permissions"
+    default: true
+  chatlogexporter.export:
+    description: Allows exporting chat logs
+    default: op

@@ -1,0 +1,15 @@
+head:
+  ==: org.bukkit.inventory.ItemStack
+  v: 4189
+  type: PLAYER_HEAD
+  meta:
+    ==: ItemMeta
+    meta-type: SKULL
+    skull-owner:
+      ==: PlayerProfile
+      uniqueId: ba70a6e4-357e-4f17-a382-3f0881685e89
+      name: east_company
+      properties:
+      - name: textures
+        value: ewogICJ0aW1lc3RhbXAiIDogMTc0Njg4NTMzODg0MiwKICAicHJvZmlsZUlkIiA6ICJlZGUyYzdhMGFjNjM0MTNiYjA5ZDNmMGJlZTllYzhlYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ0aGVEZXZKYWRlIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NjODBlNWU5OWVjMzQ4N2IyYTRlMTBkZmRmNjIyNGY2NDUxNWQ0YmMzYzJmZDA0NWRiOTZjNDVkMmY5YWY2ZjEiCiAgICB9CiAgfQp9
+        signature: N2yc0NADw6uw52QN1J//0FE8XmATLZz2OuV+07+FTJP00WO12fJMlKQoSqt8rtTg3QHU/lzSBfAWOr9gSqbVdfJ6v7SZBlh00N3wicrKIKSIvyCSZDmfmfhJap/T46ZMhqyKum/hkC2E3kLrNMg8tSiDUEN5b36Wq6iCiDdVcL1ivcljxz+lb7IoZ0c32p4ZmRn0ykONwaa+AR9ePo97t+vfaR+HMTVo68NnJW6gVc2+gycG/BzEfSzlFe6WuXYa64THTmqzr6E6UQFIuJPmgOlyGC21QlGsJOIvh85MocDlP9yQDF2g++IzDWscTbkQDiRQJJMoqZAyUamFY+DfZU2ReOMdhQSBsRd6maUtio7CkdzGQfXXXOmqsCiUuRjPBC/bp9sJjRJu9rzGf7Bn0SL+6GljP0EiA9YuIR7tiM8qfK5RpVAML0MP+51xzjpf+XLLL4px3x2P3SFie9JoiL8kW2W25WxaG0a+obqHPJ0zH3N5nhz2KkupraMxNYNrg2UlI+K/W+1WfMJR/cXgYpwl/+nSD4La9Vns95lGy97t/76SB5G4uutyLafozQ0SnVvTUjQQFs1rsNVhvr+44v/7qj+8NAQSPL4knji4zfZ1XvtE9GducfjE+b58vSjM1a+RSnL184mLsO1pITZJ+yj6TqB0Agrcql2yAN2On20=
